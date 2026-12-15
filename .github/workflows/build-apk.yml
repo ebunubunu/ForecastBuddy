@@ -77,7 +77,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           VERSION_CODE: ${{ github.run_number }}
           VERSION_NAME: ${{ github.ref_type == 'tag' && github.ref_name || '0.1.0-dev' }}
-        run: ./gradlew assembleRelease --stacktrace
+        run: chmod +x gradlew && ./gradlew assembleRelease --stacktrace
 
       - name: Rename APK
         run: |
