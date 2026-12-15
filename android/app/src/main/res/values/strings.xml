@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ForecastBuddy</string>
+    <string name="title_activity_main">ForecastBuddy</string>
+    <string name="package_name">io.github.ebunubunu.forecastbuddy</string>
+    <string name="custom_url_scheme">io.github.ebunubunu.forecastbuddy</string>
+</resources>

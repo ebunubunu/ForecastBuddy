@@ -1,0 +1,39 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-apk/
+
+# Android / Gradle
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+*.apk
+*.aab
+
+# Signing material - never commit
+*.keystore
+*.jks
+keystore.properties
+
+# Local data / caches
+*.db
+*.sqlite
+.cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Generated binary assets - the repo is text-only; these are produced by
+# scripts/generate-assets.py from assets/icon.png.b64 (see README/STATUS)
+assets/icon.png
+public/icon.png
+docs/icon.png
+android/app/src/main/res/mipmap-*/ic_launcher*.png
+android/app/src/main/res/drawable*/splash.png
+android/gradle/wrapper/gradle-wrapper.jar
+repo-files.txt
