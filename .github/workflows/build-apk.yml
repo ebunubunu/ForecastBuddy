@@ -65,7 +65,7 @@ jobs:
             version=$(grep -o 'gradle-[0-9.]*' gradle/wrapper/gradle-wrapper.properties | head -1 | cut -d- -f2)
             echo "Generating Gradle wrapper $version in a temp dir"
             tmp=$(mktemp -d)
-            (cd "$tmp" && gradle wrapper --gradle-version "$version" >/dev/null)
+            (cd "$tmp" && touch settings.gradle && gradle wrapper --gradle-version "$version" >/dev/null)
             cp "$tmp/gradle/wrapper/gradle-wrapper.jar" gradle/wrapper/gradle-wrapper.jar
           fi
 
