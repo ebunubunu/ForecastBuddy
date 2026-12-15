@@ -28,7 +28,7 @@ jobs:
       - name: Install Android SDK packages
         uses: android-actions/setup-android@v3
         with:
-          packages: 'platforms;android-37 build-tools;37.0.0'
+          packages: 'platforms;android-36 build-tools;36.0.0'
 
       # The repo is text-only: all PNG assets are generated from
       # assets/icon.png.b64 (see scripts/generate-assets.py)
